@@ -79,7 +79,10 @@
 
 <div align="center">
 
-![Jairus's GitHub stats](https://github-readme-stats.vercel.app/api?username=JairusCollantes&show_icons=true&hide_title=true&theme=radical&hide_border=true)
+![Jairus's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JairusCollantes&theme=radical)
+
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JairusCollantes&theme=radical" alt="Top languages by commit" />
+<img height="165" src="https://streak-stats.demolab.com?user=JairusCollantes&theme=radical&hide_border=true" alt="GitHub streak" />
 
 *Thanks for stopping by — feel free to reach out about internships or collaboration.*
 
