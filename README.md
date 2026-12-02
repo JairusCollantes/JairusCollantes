@@ -4,7 +4,7 @@
 
 **Aspiring Full-Stack & AI Chatbot Developer** · CS student @ MSEUF · Philippines 🇵🇭 (UTC+8)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jairus.my-board.org-d61f4a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jairus.my-board.org/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jairus.my--board.org-d61f4a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jairus.my-board.org/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jairus%20Collantes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jairus-mark-collantes)
 [![Email](https://img.shields.io/badge/Email-jairuscollantes0@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jairuscollantes0@gmail.com)
 
