@@ -1,51 +1,86 @@
-# Hi, I'm Jairus Mark C. Collantes 
+<div align="center">
 
-**Aspiring Full-Stack & AI Chatbot Developer** · CS @ MSEUF (expected 2029) · Philippines (UTC+8)
+# Hi, I'm Jairus 👋
 
-I'm a Computer Science student majoring in Software Engineering. I build web and desktop projects with **React, JavaScript, PHP/MySQL** and **Python (Pygame, PyQt)** — fundamentals first: clean code, prepared statements, simple auth flows.
+**Aspiring Full-Stack & AI Chatbot Developer** · CS student @ MSEUF · Philippines 🇵🇭 (UTC+8)
 
-## 🚀 Featured Project — RORA
+[![Portfolio](https://img.shields.io/badge/Portfolio-jairus.my-board.org-d61f4a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jairus.my-board.org/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jairus%20Collantes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jairus-mark-collantes)
+[![Email](https://img.shields.io/badge/Email-jairuscollantes0@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jairuscollantes0@gmail.com)
 
-**RORA (Reactive Open Response Agent)** — my personal AI-chat experiment at [rora.is-best.net](https://rora.is-best.net)
+</div>
 
-- Calls the **Groq API** through a Cloudflare Workers proxy
-- PHP/MySQL backend for chat history
-- Ongoing learning project: streaming responses, safe data handling
+---
 
-*Status: live experiment, not commercial work.*
+### 👨‍💻 About me
 
-## 🛠️ Tech Stack
+- 🎓 BS Computer Science, major in **Software Engineering** — Manuel S. Enverga University Foundation (expected 2029)
+- 🛠️ I build web and desktop projects with **React, JavaScript, PHP/MySQL** and **Python** (PyQt, Pygame)
+- 🤖 Currently building **Knoviq** (AI learning platform) and **RORA** (Groq-powered chatbot)
+- 🌱 Learning proper fundamentals first: clean code, prepared statements, simple auth flows
+- 🌏 Open to **remote internships** and collaboration
+- 🗣️ English · 日本語勉強中
 
-| Frontend | Backend & Data | AI & Cloud | Desktop & Tools |
-|---|---|---|---|
-| React · Vite · JavaScript · HTML · CSS | Node.js · PHP · MongoDB · MySQL | Groq · Cloudflare · Vercel | Python · PyQt · Pygame · GitHub |
+---
 
-## 📂 More Projects
+### 🧰 Tech stack
 
-- **Brick Break** — arcade brick-breaker in Pygame *(school exercise)* → [code](https://github.com/JairusCollantes/brick-break)
-- **Poker Game** — PyQt desktop poker with MySQL persistence *(school finals)* → [code](https://github.com/JairusCollantes/finals)
-- **Codedump** — my HTML/CSS/JS practice site → [live](https://codedump.my-board.org/)
+**Frontend**
 
-## 🎓 Education
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=fff)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=fff)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=fff)
 
-- **B.S. Computer Science, Major in Software Engineering** — Manuel S. Enverga University Foundation (enrolled · expected 2029)
-- **High Honors, STEM** — Luis Palad Integrated High School
+**Backend & Data**
 
-## 📜 Certificates (Coursera)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=fff)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=fff)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=fff)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=fff)
 
-- **Google Data Analysis with Python** — Python basics, data structures, cleaning raw data ([verify](https://coursera.org/share/cbf3d2ecafb5fd1cf31fa256d367d295))
-- **Python GUI Development with PyQt (EDUCBA)** — widgets, desktop apps, MySQL-backed project ([verify](https://coursera.org/share/8d9f8194794b23babd3217fd81201d8d))
-- **Programming in Python: A Hands-on Introduction (Codio)** — fundamentals, functions, OOP basics ([verify](https://coursera.org/share/a083b5d91f356c6f75ba6f697c60a3b5))
+**AI & Cloud**
 
-## 🌐 Languages
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=fff)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=fff)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=fff)
 
-- English (working language) · Japanese (elementary, studying — 勉強中)
+**Languages & Tools**
 
-## 📬 Contact
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff)
+![PyQt](https://img.shields.io/badge/PyQt-41CD52?style=flat-square&logo=qt&logoColor=fff)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=fff)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=fff)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=fff)
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=fff)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=fff)
 
-- 📧 jairuscollantes0@gmail.com *(replies within ~2 days)*
-- 💼 [LinkedIn](https://www.linkedin.com/in/jairus-mark-collantes)
-- 🌍 [Portfolio](https://jairus.my-board.org/) · [日本語版](https://jairus.my-board.org/index_ja.html)
+---
 
-*Open to remote internships and collaboration. Updated Sep 2026.*
+### 🚀 Featured projects
 
+| Project | What it is | Stack |
+|---|---|---|
+| **[Knoviq](https://knoviqq.vercel.app)** · [code](https://github.com/JairusCollantes/knoviq) | AI-powered interactive learning & review platform — enter a topic, generate a lesson, practice, track progress | React · Vite · Supabase · Vercel |
+| **[RORA](https://rora.is-best.net)** | Reactive Open Response Agent — AI chatbot calling the Groq API through a Cloudflare Workers proxy, with PHP/MySQL chat history | Groq · Cloudflare Workers · JS · PHP · MySQL |
+| **[Brick Break](https://github.com/JairusCollantes/brick-break)** | Arcade brick-breaker with core loop, collision, scoring and levels | Python · Pygame |
+| **[Poker Game](https://github.com/JairusCollantes/finals)** | Desktop poker game with a PyQt UI and MySQL persistence | Python · PyQt · MySQL |
+
+---
+
+### 📜 Certificates
+
+- **Google Data Analysis with Python** — Google via Coursera
+- **Python GUI Development with PyQt** — EDUCBA via Coursera
+- **Programming in Python: A Hands-on Introduction** — Codio via Coursera
+
+---
+
+<div align="center">
+
+![Jairus's GitHub stats](https://github-readme-stats.vercel.app/api?username=JairusCollantes&show_icons=true&hide_title=true&theme=radical&hide_border=true)
+
+*Thanks for stopping by — feel free to reach out about internships or collaboration.*
+
+</div>
